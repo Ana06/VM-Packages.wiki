@@ -1,6 +1,7 @@
 HELLO
 | Run   | Date  | Count | Packages |
 | :---- | :---- | :---- | :------- |
+| [#9](https://github.com/Ana06/VM-Packages/actions/runs/7992565491) Win22 | 2024-02-21 16:48 | 0/1 | :partying_face:  |
 | [#9](https://github.com/Ana06/VM-Packages/actions/runs/7992565491) Win19 | 2024-02-21 16:46 | 1/1 | [microsoft-windows-terminal.vm](https://github.com/Ana06/VM-Packages/blob/3ea4c2061f6bba41596ea2ecd70c84f263080941/packages/microsoft-windows-terminal.vm) |
 | [#8](https://github.com/Ana06/VM-Packages/actions/runs/7991731712) Win22 | 2024-02-21 15:49 | 0/1 | :partying_face:  |
 | [#8](https://github.com/Ana06/VM-Packages/actions/runs/7991731712) Win19 | 2024-02-21 15:47 | 1/1 | [microsoft-windows-terminal.vm](https://github.com/Ana06/VM-Packages/blob/62ff8e506203c6ba2cdbbfb5ba53d749b6cea873/packages/microsoft-windows-terminal.vm) |
