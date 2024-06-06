@@ -1,3 +1,5 @@
-# My menu
+# Documentation
 * [[Home]]
+
+# Daily testing
 * [[Daily Failures]]
