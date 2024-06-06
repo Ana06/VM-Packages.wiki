@@ -1,5 +1,7 @@
-### Documentation
+#### [[Home]]
 * [[Home]]
 
-### Daily testing
+***
+
+#### Daily testing
 * [[Daily Failures]]
