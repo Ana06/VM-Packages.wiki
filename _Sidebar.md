@@ -1,10 +1,10 @@
-### Documentation
-* [[**Home**]]
+## Documentation
+* [[Home]]
 
 ***
-### Daily testing
+## Daily testing
 * **[[Daily Failures]]**
-* [MyGet Mismatches](MyGet-Version-Mismatches)
+* **[MyGet Mismatches](MyGet-Version-Mismatches)**
 
 ***
 
