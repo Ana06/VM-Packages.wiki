@@ -1,9 +1,9 @@
 ### Documentation
-* [[Home]]
+* [[**Home**]]
 
 ***
 ### Daily testing
-* [[Daily Failures]]
+* **[[Daily Failures]]**
 * [MyGet Mismatches](MyGet-Version-Mismatches)
 
 ***
