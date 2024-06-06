@@ -2,259 +2,263 @@ The following packages local version do not match the latest version in MyGet.
 
 | Package Name                             | MyGet version             | Local version             |
 |-|-|-|
-| 010editor.vm                             |            0.0.0.20240217 |                    14.0.1 |
-| 7zip-15-05.vm                            |            0.0.0.20240217 |          15.05.0.20240507 |
-| 7zip-nsis.vm                             |            0.0.0.20240217 |          23.01.0.20240507 |
-| 7zip.vm                                  |            0.0.0.20240217 |            0.0.0.20240425 |
-| adconnectdump.vm                         |            0.0.0.20240217 |            0.0.0.20240412 |
-| aleapp.vm                                |            0.0.0.20240217 |                     3.2.2 |
-| amcacheparser.vm                         |            0.0.0.20240217 |            1.5.1.20240411 |
-| apimonitor.vm                            |            0.0.0.20240217 |           2.13.0.20220224 |
-| apktool.vm                               |            0.0.0.20240217 |                     2.9.3 |
-| appcompatcacheparser.vm                  |            0.0.0.20240217 |            1.5.0.20240411 |
-| arsenalimagemounter.vm                   |            0.0.0.20240217 |                  3.11.290 |
-| asreproast.vm                            |            0.0.0.20240217 |            0.0.0.20240412 |
-| autopsy.vm                               |            0.0.0.20240217 |                    4.21.0 |
-| azurehound.vm                            |            0.0.0.20240217 |                     2.1.9 |
-| badassmacros.vm                          |            0.0.0.20240217 |                       1.0 |
-| bindiff.vm                               |            0.0.0.20240217 |            8.0.0.20240402 |
-| blobrunner.vm                            |            0.0.0.20240217 |            0.0.5.20240411 |
-| blobrunner64.vm                          |            0.0.0.20240217 |            0.0.5.20240411 |
-| bloodhound-custom-queries.vm             |            0.0.0.20240217 |            0.0.0.20240412 |
-| bloodhound.vm                            |            0.0.0.20240217 |            4.3.1.20240411 |
-| bstrings.vm                              |            0.0.0.20240217 |            1.5.2.20240411 |
-| bytecodeviewer.vm                        |            0.0.0.20240217 |                      2.12 |
-| c3.vm                                    |            0.0.0.20240217 |            0.0.0.20240412 |
-| capa.vm                                  |            0.0.0.20240217 |            7.0.1.20240411 |
-| certify.vm                               |            0.0.0.20240217 |            1.1.0.20240412 |
-| chainsaw.vm                              |            0.0.0.20240217 |                     2.9.0 |
-| cmder.vm                                 |            0.0.0.20240217 |           1.3.24.20240217 |
-| codetrack.vm                             |            0.0.0.20240217 |            1.0.3.20230526 |
-| common.vm                                |            0.0.0.20240217 |            0.0.0.20240516 |
-| confuserex.vm                            |            0.0.0.20240217 |            1.6.0.20230713 |
-| covenant.vm                              |            0.0.0.20240217 |            0.0.0.20240412 |
-| credninja.vm                             |            0.0.0.20240217 |            2.3.0.20240412 |
-| cryptotester.vm                          |            0.0.0.20240217 |            1.7.1.20240411 |
-| cutter.vm                                |            0.0.0.20240217 |            2.3.4.20240411 |
-| cyberchef.vm                             |            0.0.0.20240217 |                   10.18.6 |
-| cygwin.vm                                |            0.0.0.20240217 |                     3.5.3 |
-| dcode.vm                                 |            0.0.0.20240217 |        5.6.24123.20240507 |
-| de4dot-cex.vm                            |            0.0.0.20240217 |            4.0.0.20240411 |
-| debloat.vm                               |            0.0.0.20240217 |            0.0.0.20240327 |
-| dependencywalker.vm                      |            0.0.0.20240217 |                  2.2.6000 |
-| dex2jar.vm                               |            0.0.0.20240217 |            2.3.0.20240411 |
-| didier-stevens-beta.vm                   |            0.0.0.20240217 |            0.0.0.20240226 |
-| didier-stevens-suite.vm                  |            0.0.0.20240217 |            0.0.0.20240226 |
-| die.vm                                   |            0.0.0.20240217 |                      3.09 |
-| dll-to-exe.vm                            |            0.0.0.20240217 |                       1.1 |
-| dnlib.vm                                 |            0.0.0.20240217 |                     4.0.0 |
-| dnspyex.vm                               |            0.0.0.20240217 |            6.5.0.20240411 |
-| dokan.vm                                 |            0.0.0.20240217 |                     2.1.0 |
-| dotdumper.vm                             |            0.0.0.20240217 |            1.1.0.20240411 |
-| dotnet-6.vm                              |            0.0.0.20240217 |            0.0.0.20240507 |
-| dotnettojscript.vm                       |            0.0.0.20240217 |            0.0.0.20240412 |
-| dumpert.vm                               |            0.0.0.20240217 |            0.0.0.20240412 |
-| egress-assess.vm                         |            0.0.0.20240217 |            0.0.0.20240412 |
-| event-log-explorer.vm                    |            0.0.0.20240217 |            5.5.0.20240321 |
-| evilclippy.vm                            |            0.0.0.20240217 |            1.3.0.20240412 |
-| evtxecmd.vm                              |            0.0.0.20240217 |            1.5.0.20240411 |
-| exeinfope.vm                             |            0.0.0.20240217 |            0.0.7.20240411 |
-| exiftool.vm                              |            0.0.0.20240217 |                   12.85.0 |
-| explorersuite.vm                         |            0.0.0.20240217 |            0.0.0.20230925 |
-| extreme_dumper.vm                        |            0.0.0.20240217 |            4.0.0.20240603 |
-| ezviewer.vm                              |            0.0.0.20240217 |            2.0.0.20240411 |
-| fakenet-ng.vm                            |            0.0.0.20240217 |            3.2.0.20240425 |
-| fiddler.vm                               |            0.0.0.20240217 |                 5.0.20243 |
-| file.vm                                  |            0.0.0.20240217 |            0.0.0.20240411 |
-| floss.vm                                 |            0.0.0.20240217 |                     3.1.0 |
-| ftk-imager.vm                            |            0.0.0.20240217 |            4.7.1.20231207 |
-| fuzzdb.vm                                |            0.0.0.20240217 |            0.0.0.20240412 |
-| gadgettojscript.vm                       |            0.0.0.20240217 |            2.0.0.20240412 |
-| garbageman.vm                            |            0.0.0.20240217 |            0.2.4.20240411 |
-| getlapspasswords.vm                      |            0.0.0.20240217 |            0.0.0.20240125 |
-| ghidra.vm                                |            0.0.0.20240217 |                    11.0.3 |
-| gobuster.vm                              |            0.0.0.20240217 |                     3.6.0 |
-| googlechrome.vm                          |            0.0.0.20240217 |            0.0.0.20240425 |
-| goresym.vm                               |            0.0.0.20240217 |                     2.7.4 |
-| gowitness.vm                             |            0.0.0.20240217 |            2.5.1.20240112 |
-| group3r.vm                               |            0.0.0.20240217 |                    1.0.59 |
-| hashcat.vm                               |            0.0.0.20240217 |            6.2.6.20240410 |
-| hasher.vm                                |            0.0.0.20240217 |            2.0.0.20240411 |
-| hashmyfiles.vm                           |            0.0.0.20240217 |            0.0.0.20240411 |
-| hayabusa.vm                              |            0.0.0.20240217 |                    2.15.0 |
-| hollowshunter.vm                         |            0.0.0.20240217 |            0.3.9.20240411 |
-| hxd.vm                                   |            0.0.0.20240217 |            2.5.0.20230925 |
-| ida.plugin.capa.vm                       |            0.0.0.20240217 |            7.0.1.20240425 |
-| ida.plugin.comida.vm                     |            0.0.0.20240217 |            0.0.0.20240507 |
-| ida.plugin.dereferencing.vm              |            0.0.0.20240217 |            0.0.0.20240430 |
-| ida.plugin.diaphora.vm                   |            0.0.0.20240217 |                     3.2.1 |
-| ida.plugin.flare.vm                      |            0.0.0.20240217 |            0.0.0.20240513 |
-| ida.plugin.hashdb.vm                     |            0.0.0.20240217 |                     1.9.0 |
-| ida.plugin.ifl.vm                        |            0.0.0.20240217 |                     1.4.4 |
-| ida.plugin.lighthouse.vm                 |            0.0.0.20240217 |            0.0.0.20240507 |
-| ida.plugin.sigmaker.vm                   |            0.0.0.20240217 |                     1.0.2 |
-| idafree.vm                               |            0.0.0.20240217 |            8.4.0.20240528 |
-| idr.vm                                   |            0.0.0.20240217 |            0.0.0.20230627 |
-| ifpstools.vm                             |            0.0.0.20240217 |            2.0.2.20240411 |
-| ilspy.vm                                 |            0.0.0.20240217 |                     8.2.0 |
-| imhex.vm                                 |            0.0.0.20240217 |                    1.33.2 |
-| innoextract.vm                           |            0.0.0.20240217 |            1.9.0.20240411 |
-| innounp.vm                               |            0.0.0.20240217 |           0.50.0.20230710 |
-| installer.vm                             |            0.0.0.20240217 |            0.0.0.20240402 |
-| internal-monologue.vm                    |            0.0.0.20240217 |            0.0.0.20240412 |
-| inveigh.vm                               |            0.0.0.20240217 |           2.0.10.20240411 |
-| invokedosfuscation.vm                    |            0.0.0.20240217 |            1.0.0.20240412 |
-| invokeobfuscation.vm                     |            0.0.0.20240217 |            1.8.2.20240412 |
-| isd.vm                                   |            0.0.0.20240217 |            1.5.0.20240217 |
-| jlecmd.vm                                |            0.0.0.20240217 |            1.5.0.20240411 |
-| js-deobfuscator.vm                       |            0.0.0.20240217 |            0.0.0.20240516 |
-| juicypotato.vm                           |            0.0.0.20240217 |                       0.1 |
-| jumplist_explorer.vm                     |            0.0.0.20240217 |            2.0.0.20240411 |
-| keethief.vm                              |            0.0.0.20240217 |            0.0.0.20240412 |
-| kerbrute.vm                              |            0.0.0.20240217 |                     1.0.3 |
-| kernel-ost-viewer.vm                     |            0.0.0.20240217 |                      21.1 |
-| kernel-outlook-pst-viewer.vm             |            0.0.0.20240217 |                      20.3 |
-| ldapnomnom.vm                            |            0.0.0.20240217 |                     1.2.0 |
-| lecmd.vm                                 |            0.0.0.20240217 |            1.5.0.20240411 |
-| libraries.python3.vm                     |            0.0.0.20240217 |            0.0.0.20240425 |
-| logfileparser.vm                         |            0.0.0.20240217 |            2.0.0.20240411 |
-| magika.vm                                |            0.0.0.20240217 |                     0.5.1 |
-| mailsniper.vm                            |            0.0.0.20240217 |            0.0.0.20230712 |
-| malware-jail.vm                          |            0.0.0.20240217 |            0.0.0.20240419 |
-| map.vm                                   |            0.0.0.20240217 |            0.0.0.20240416 |
-| memprocfs.vm                             |            0.0.0.20240217 |                    5.9.14 |
-| merlin.vm                                |            0.0.0.20240217 |                     2.1.3 |
-| metasploit.vm                            |            0.0.0.20240217 |           6.3.30.20230811 |
-| mfasweep.vm                              |            0.0.0.20240217 |            0.0.0.20230710 |
-| mftecmd.vm                               |            0.0.0.20240217 |            1.2.2.20240411 |
-| mft_explorer.vm                          |            0.0.0.20240217 |            2.0.0.20240411 |
-| microburst.vm                            |            0.0.0.20240217 |            0.0.0.20240412 |
-| mimikatz.vm                              |            0.0.0.20240217 |                     2.2.0 |
-| minidump.vm                              |            0.0.0.20240217 |            0.0.0.20230711 |
-| nanodump.vm                              |            0.0.0.20240217 |            0.0.0.20240412 |
-| nasm.vm                                  |            0.0.0.20240217 |                    2.16.3 |
-| net-reactor-slayer.vm                    |            0.0.0.20240217 |            6.4.0.20230621 |
-| netcat.vm                                |            0.0.0.20240217 |                    1.12.0 |
-| netgpppassword.vm                        |            0.0.0.20240217 |                       1.0 |
-| networkminer.vm                          |            0.0.0.20240217 |                     2.9.0 |
-| nmap.vm                                  |            0.0.0.20240217 |    7.93.20230418.20240102 |
-| nodejs.vm                                |            0.0.0.20240217 |            0.0.0.20240516 |
-| notepadplusplus.vm                       |            0.0.0.20240217 |                     8.6.7 |
-| notepadpp.plugin.compare.vm              |            0.0.0.20240217 |                     2.0.2 |
-| notepadpp.plugin.jstool.vm               |            0.0.0.20240217 |                  1.2312.0 |
-| notepadpp.plugin.xmltools.vm             |            0.0.0.20240217 |            3.1.1.20231219 |
-| npcap.vm                                 |            0.0.0.20240217 |                      1.79 |
-| obfuscator-io-deobfuscator.vm            |            0.0.0.20240217 |            0.0.0.20240514 |
-| offvis.vm                                |            0.0.0.20240217 |            1.0.0.20240411 |
-| ollydbg.plugin.ollydumpex.vm             |            0.0.0.20240217 |                      1.84 |
-| ollydbg.plugin.scyllahide.vm             |            0.0.0.20240217 |                       1.4 |
-| ollydbg.vm                               |            0.0.0.20240217 |           1.10.0.20230418 |
-| ollydbg2.plugin.ollydumpex.vm            |            0.0.0.20240217 |                      1.84 |
-| ollydbg2.plugin.scyllahide.vm            |            0.0.0.20240217 |                       1.4 |
-| ollydbg2.vm                              |            0.0.0.20240217 |           2.01.0.20230418 |
-| onenoteanalyzer.vm                       |            0.0.0.20240217 |            0.0.0.20240226 |
-| openjdk.vm                               |            0.0.0.20240217 |            0.0.0.20240202 |
-| openvpn.vm                               |            0.0.0.20240217 |           2.6.10.20240527 |
-| outflank-c2-tool-collection.vm           |            0.0.0.20240217 |            0.0.0.20240412 |
-| payloadsallthethings.vm                  |            0.0.0.20240217 |            0.0.0.20240412 |
-| pdbresym.vm                              |            0.0.0.20240217 |                     1.3.4 |
-| pdbs.pdbresym.vm                         |            0.0.0.20240217 |            0.0.0.20240417 |
-| pdfstreamdumper.vm                       |            0.0.0.20240217 |          0.9.634.20240226 |
-| peanatomist.vm                           |            0.0.0.20240217 |        0.2.11931.20240411 |
-| pebear.vm                                |            0.0.0.20240217 |            0.6.7.20240208 |
-| pecmd.vm                                 |            0.0.0.20240217 |            1.5.0.20240411 |
-| peid.vm                                  |            0.0.0.20240217 |           0.95.0.20240411 |
-| pesieve.vm                               |            0.0.0.20240217 |            0.3.9.20240305 |
-| pestudio.vm                              |            0.0.0.20240217 |           9.58.0.20240411 |
-| petitpotam.vm                            |            0.0.0.20240217 |            0.0.0.20240412 |
-| pkg-unpacker.vm                          |            0.0.0.20240217 |            1.0.0.20240419 |
-| pma-labs.vm                              |            0.0.0.20240217 |            0.0.0.20240411 |
-| powermad.vm                              |            0.0.0.20240217 |            0.0.0.20240412 |
-| powersploit.vm                           |            0.0.0.20240217 |            0.0.0.20240412 |
-| powerupsql.vm                            |            0.0.0.20240217 |            0.0.0.20240412 |
-| powerzure.vm                             |            0.0.0.20240217 |            0.0.0.20240412 |
-| procdot.vm                               |            0.0.0.20240217 |                   1.22.57 |
-| processdump.vm                           |            0.0.0.20240217 |            2.1.1.20240217 |
-| psnotify.vm                              |            0.0.0.20240217 |            0.2.4.20231020 |
-| putty.vm                                 |            0.0.0.20240217 |                    0.81.0 |
-| python3.vm                               |            0.0.0.20240217 |            0.0.0.20231019 |
-| rbcmd.vm                                 |            0.0.0.20240217 |            1.5.0.20240411 |
-| recentfilecacheparser.vm                 |            0.0.0.20240217 |            1.5.0.20240411 |
-| recmd.vm                                 |            0.0.0.20240217 |            2.0.0.20240507 |
-| regcool.vm                               |            0.0.0.20240217 |            0.0.0.20240411 |
-| registry_explorer.vm                     |            0.0.0.20240217 |            2.0.0.20240411 |
-| regshot.vm                               |            0.0.0.20240217 |            1.9.1.20240411 |
-| reg_export.vm                            |            0.0.0.20240217 |            1.3.0.20240217 |
-| resourcehacker.vm                        |            0.0.0.20240217 |            0.0.0.20240423 |
-| rla.vm                                   |            0.0.0.20240217 |            2.0.0.20240507 |
-| routesixtysink.vm                        |            0.0.0.20240217 |            0.0.0.20240412 |
-| rpcview.vm                               |            0.0.0.20240217 |            0.3.1.20240411 |
-| rubeus.vm                                |            0.0.0.20240217 |            2.3.1.20240412 |
-| rundotnetdll.vm                          |            0.0.0.20240217 |            2.2.0.20240411 |
-| safetykatz.vm                            |            0.0.0.20240217 |            0.0.0.20240412 |
-| sbecmd.vm                                |            0.0.0.20240217 |            2.0.0.20240411 |
-| scdbg.vm                                 |            0.0.0.20240217 |            0.0.0.20240411 |
-| sclauncher.vm                            |            0.0.0.20240217 |                     0.0.5 |
-| sclauncher64.vm                          |            0.0.0.20240217 |                     0.0.5 |
-| sdb_explorer.vm                          |            0.0.0.20240217 |            2.0.0.20240411 |
-| seatbelt.vm                              |            0.0.0.20240217 |            1.2.0.20240412 |
-| seclists.vm                              |            0.0.0.20240217 |         2024.1.0.20240412 |
-| setdllcharacteristics.vm                 |            0.0.0.20240217 |            0.0.1.20240411 |
-| sfextract.vm                             |            0.0.0.20240217 |                     2.1.0 |
-| sharpcliphistory.vm                      |            0.0.0.20240217 |                       1.0 |
-| sharpdpapi.vm                            |            0.0.0.20240217 |           1.11.3.20240412 |
-| sharpdump.vm                             |            0.0.0.20240217 |            0.0.0.20240412 |
-| sharpexec.vm                             |            0.0.0.20240217 |            0.0.0.20240412 |
-| sharphound.vm                            |            0.0.0.20240217 |                     2.4.1 |
-| sharplaps.vm                             |            0.0.0.20240217 |                       1.1 |
-| sharpsecdump.vm                          |            0.0.0.20240217 |            0.0.0.20240412 |
-| sharpup.vm                               |            0.0.0.20240217 |            0.0.0.20240412 |
-| sharpview.vm                             |            0.0.0.20240217 |            0.0.0.20240412 |
-| sharpwmi.vm                              |            0.0.0.20240217 |            0.0.0.20240412 |
-| shellbags_explorer.vm                    |            0.0.0.20240217 |            2.0.0.20240411 |
-| situational-awareness-bof.vm             |            0.0.0.20240217 |            0.0.0.20240412 |
-| sliver.vm                                |            0.0.0.20240217 |                    1.5.42 |
-| snaffler.vm                              |            0.0.0.20240217 |                   1.0.150 |
-| spoolsample.vm                           |            0.0.0.20240217 |            0.0.0.20240412 |
-| sqlecmd.vm                               |            0.0.0.20240217 |            1.0.0.20240411 |
-| sqlitebrowser.vm                         |            0.0.0.20240217 |                    3.12.2 |
-| sqlrecon.vm                              |            0.0.0.20240217 |                       3.3 |
-| srumecmd.vm                              |            0.0.0.20240217 |            0.5.1.20240411 |
-| statistically-likely-usernames.vm        |            0.0.0.20240217 |            0.0.0.20240412 |
-| stracciatella.vm                         |            0.0.0.20240217 |            0.7.0.20240412 |
-| streamdivert.vm                          |            0.0.0.20240217 |            1.1.0.20240411 |
-| sumecmd.vm                               |            0.0.0.20240217 |            0.5.2.20240411 |
-| sysinternals.vm                          |            0.0.0.20240217 |            0.0.0.20240306 |
-| systeminformer.vm                        |            0.0.0.20240217 |                  3.0.7645 |
-| syswhispers2.vm                          |            0.0.0.20240217 |            0.0.0.20240412 |
-| syswhispers3.vm                          |            0.0.0.20240217 |            0.0.0.20240412 |
-| teamfiltration.vm                        |            0.0.0.20240217 |            3.5.0.20240411 |
-| telnet.vm                                |            0.0.0.20240217 |            0.0.0.20230317 |
-| testdisk.vm                              |            0.0.0.20240217 |            7.2.0.20240516 |
-| timeline_explorer.vm                     |            0.0.0.20240217 |            2.0.0.20240507 |
-| tor-browser.vm                           |            0.0.0.20240217 |                   13.0.15 |
-| total-registry.vm                        |            0.0.0.20240217 |            0.9.7.20240228 |
-| trustedsec-remote-ops-bof.vm             |            0.0.0.20240217 |            0.0.0.20240531 |
-| unhook-bof.vm                            |            0.0.0.20240217 |            0.0.0.20240412 |
-| uniextract2.vm                           |            0.0.0.20240217 |            2.0.0.20240411 |
-| upx.vm                                   |            0.0.0.20240217 |                     4.2.4 |
-| vbdec.vm                                 |            0.0.0.20240217 |          1.0.917.20240217 |
-| vcredist140.vm                           |            0.0.0.20240217 |            0.0.0.20231019 |
-| visualstudio.vm                          |            0.0.0.20240217 |           17.6.1.20240217 |
-| vnc-viewer.vm                            |            0.0.0.20240217 |                     7.7.0 |
-| vscmount.vm                              |            0.0.0.20240217 |            1.5.0.20240411 |
-| vscode.vm                                |            0.0.0.20240217 |                    1.89.1 |
-| whisker.vm                               |            0.0.0.20240217 |            0.0.0.20240412 |
-| windbg.vm                                |            0.0.0.20240217 |                     0.0.0 |
-| windows-terminal.vm                      |            0.0.0.20240217 |       1.19.10573.20240402 |
-| windump.vm                               |            0.0.0.20240217 |                       0.3 |
-| winscp.vm                                |            0.0.0.20240217 |                     6.3.3 |
-| wireshark.vm                             |            0.0.0.20240217 |                     4.2.5 |
-| wmimplant.vm                             |            0.0.0.20240217 |            0.0.0.20240125 |
-| wxtcmd.vm                                |            0.0.0.20240217 |            1.0.0.20240411 |
-| x64dbg.plugin.dbgchild.vm                |            0.0.0.20240217 |                        10 |
-| x64dbg.plugin.ollydumpex.vm              |            0.0.0.20240217 |                      1.84 |
-| x64dbg.plugin.scyllahide.vm              |            0.0.0.20240217 |                       1.4 |
-| x64dbg.plugin.x64dbgpy.vm                |            0.0.0.20240217 |           1.0.59.20240124 |
-| x64dbg.vm                                |            0.0.0.20240217 |                2024.04.11 |
-| yara.vm                                  |            0.0.0.20240217 |                     4.5.1 |
+| 010editor.vm                             |                           |                    14.0.1 |
+| 7zip-15-05.vm                            |                           |          15.05.0.20240507 |
+| 7zip-nsis.vm                             |                           |          23.01.0.20240507 |
+| 7zip.vm                                  |                           |            0.0.0.20240425 |
+| adconnectdump.vm                         |                           |            0.0.0.20240412 |
+| aleapp.vm                                |                           |                     3.2.2 |
+| amcacheparser.vm                         |                           |            1.5.1.20240411 |
+| apimonitor.vm                            |                           |           2.13.0.20220224 |
+| apktool.vm                               |                           |                     2.9.3 |
+| appcompatcacheparser.vm                  |                           |            1.5.0.20240411 |
+| arsenalimagemounter.vm                   |                           |                  3.11.290 |
+| asreproast.vm                            |                           |            0.0.0.20240412 |
+| autopsy.vm                               |                           |                    4.21.0 |
+| azurehound.vm                            |                           |                     2.1.9 |
+| badassmacros.vm                          |                           |                       1.0 |
+| bindiff.vm                               |                           |            8.0.0.20240402 |
+| blobrunner.vm                            |                           |            0.0.5.20240411 |
+| blobrunner64.vm                          |                           |            0.0.5.20240411 |
+| bloodhound-custom-queries.vm             |                           |            0.0.0.20240412 |
+| bloodhound.vm                            |                           |            4.3.1.20240411 |
+| bstrings.vm                              |                           |            1.5.2.20240411 |
+| burp-free.vm                             |                           |            0.0.0.20240217 |
+| bytecodeviewer.vm                        |                           |                      2.12 |
+| c3.vm                                    |                           |            0.0.0.20240412 |
+| capa.vm                                  |                           |            7.0.1.20240411 |
+| certify.vm                               |                           |            1.1.0.20240412 |
+| chainsaw.vm                              |                           |                     2.9.0 |
+| cmder.vm                                 |                           |           1.3.24.20240217 |
+| codetrack.vm                             |                           |            1.0.3.20230526 |
+| common.vm                                |                           |            0.0.0.20240516 |
+| confuserex.vm                            |                           |            1.6.0.20230713 |
+| covenant.vm                              |                           |            0.0.0.20240412 |
+| credninja.vm                             |                           |            2.3.0.20240412 |
+| cryptotester.vm                          |                           |            1.7.1.20240411 |
+| cutter.vm                                |                           |            2.3.4.20240411 |
+| cyberchef.vm                             |                           |                   10.18.6 |
+| cygwin.vm                                |                           |                     3.5.3 |
+| dcode.vm                                 |                           |        5.6.24123.20240507 |
+| de4dot-cex.vm                            |                           |            4.0.0.20240411 |
+| debloat.vm                               |                           |            0.0.0.20240327 |
+| dependencywalker.vm                      |                           |                  2.2.6000 |
+| dex2jar.vm                               |                           |            2.3.0.20240411 |
+| didier-stevens-beta.vm                   |                           |            0.0.0.20240226 |
+| didier-stevens-suite.vm                  |                           |            0.0.0.20240226 |
+| die.vm                                   |                           |                      3.09 |
+| dll-to-exe.vm                            |                           |                       1.1 |
+| dnlib.vm                                 |                           |                     4.0.0 |
+| dnspyex.vm                               |                           |            6.5.0.20240411 |
+| dokan.vm                                 |                           |                     2.1.0 |
+| dotdumper.vm                             |                           |            1.1.0.20240411 |
+| dotnet-6.vm                              |                           |            0.0.0.20240507 |
+| dotnettojscript.vm                       |                           |            0.0.0.20240412 |
+| dumpert.vm                               |                           |            0.0.0.20240412 |
+| egress-assess.vm                         |                           |            0.0.0.20240412 |
+| event-log-explorer.vm                    |                           |            5.5.0.20240321 |
+| evilclippy.vm                            |                           |            1.3.0.20240412 |
+| evtxecmd.vm                              |                           |            1.5.0.20240411 |
+| exeinfope.vm                             |                           |            0.0.7.20240411 |
+| exiftool.vm                              |                           |                   12.85.0 |
+| explorersuite.vm                         |                           |            0.0.0.20230925 |
+| extreme_dumper.vm                        |                           |            4.0.0.20240603 |
+| ezviewer.vm                              |                           |            2.0.0.20240411 |
+| fakenet-ng.vm                            |                           |            3.2.0.20240425 |
+| fiddler.vm                               |                           |                 5.0.20243 |
+| file.vm                                  |                           |            0.0.0.20240411 |
+| floss.vm                                 |                           |                     3.1.0 |
+| ftk-imager.vm                            |                           |            4.7.1.20231207 |
+| fuzzdb.vm                                |                           |            0.0.0.20240412 |
+| gadgettojscript.vm                       |                           |            2.0.0.20240412 |
+| garbageman.vm                            |                           |            0.2.4.20240411 |
+| getlapspasswords.vm                      |                           |            0.0.0.20240125 |
+| ghidra.vm                                |                           |                    11.0.3 |
+| gobuster.vm                              |                           |                     3.6.0 |
+| googlechrome.vm                          |                           |            0.0.0.20240425 |
+| goresym.vm                               |                           |                     2.7.4 |
+| gowitness.vm                             |                           |            2.5.1.20240112 |
+| group3r.vm                               |                           |                    1.0.59 |
+| hashcat.vm                               |                           |            6.2.6.20240410 |
+| hasher.vm                                |                           |            2.0.0.20240411 |
+| hashmyfiles.vm                           |                           |            0.0.0.20240411 |
+| hayabusa.vm                              |                           |                    2.15.0 |
+| hollowshunter.vm                         |                           |            0.3.9.20240411 |
+| hxd.vm                                   |                           |            2.5.0.20230925 |
+| ida.plugin.capa.vm                       |                           |            7.0.1.20240425 |
+| ida.plugin.comida.vm                     |                           |            0.0.0.20240507 |
+| ida.plugin.dereferencing.vm              |                           |            0.0.0.20240430 |
+| ida.plugin.diaphora.vm                   |                           |                     3.2.1 |
+| ida.plugin.flare.vm                      |                           |            0.0.0.20240513 |
+| ida.plugin.hashdb.vm                     |                           |                     1.9.0 |
+| ida.plugin.ifl.vm                        |                           |                     1.4.4 |
+| ida.plugin.lighthouse.vm                 |                           |            0.0.0.20240507 |
+| ida.plugin.sigmaker.vm                   |                           |                     1.0.2 |
+| idafree.vm                               |                           |            8.4.0.20240528 |
+| idr.vm                                   |                           |            0.0.0.20230627 |
+| ifpstools.vm                             |                           |            2.0.2.20240411 |
+| ilspy.vm                                 |                           |                     8.2.0 |
+| imhex.vm                                 |                           |                    1.33.2 |
+| innoextract.vm                           |                           |            1.9.0.20240411 |
+| innounp.vm                               |                           |           0.50.0.20230710 |
+| installer.vm                             |                           |            0.0.0.20240402 |
+| internal-monologue.vm                    |                           |            0.0.0.20240412 |
+| inveigh.vm                               |                           |           2.0.10.20240411 |
+| invokedosfuscation.vm                    |                           |            1.0.0.20240412 |
+| invokeobfuscation.vm                     |                           |            1.8.2.20240412 |
+| isd.vm                                   |                           |            1.5.0.20240217 |
+| jlecmd.vm                                |                           |            1.5.0.20240411 |
+| js-deobfuscator.vm                       |                           |            0.0.0.20240516 |
+| juicypotato.vm                           |                           |                       0.1 |
+| jumplist_explorer.vm                     |                           |            2.0.0.20240411 |
+| keethief.vm                              |                           |            0.0.0.20240412 |
+| kerbrute.vm                              |                           |                     1.0.3 |
+| kernel-ost-viewer.vm                     |                           |                      21.1 |
+| kernel-outlook-pst-viewer.vm             |                           |                      20.3 |
+| ldapnomnom.vm                            |                           |                     1.2.0 |
+| lecmd.vm                                 |                           |            1.5.0.20240411 |
+| libraries.python3.vm                     |                           |            0.0.0.20240425 |
+| logfileparser.vm                         |                           |            2.0.0.20240411 |
+| magika.vm                                |                           |                     0.5.1 |
+| mailsniper.vm                            |                           |            0.0.0.20230712 |
+| malware-jail.vm                          |                           |            0.0.0.20240419 |
+| map.vm                                   |                           |            0.0.0.20240416 |
+| memprocfs.vm                             |                           |                    5.9.14 |
+| merlin.vm                                |                           |                     2.1.3 |
+| metasploit.vm                            |                           |           6.3.30.20230811 |
+| mfasweep.vm                              |                           |            0.0.0.20230710 |
+| mftecmd.vm                               |                           |            1.2.2.20240411 |
+| mft_explorer.vm                          |                           |            2.0.0.20240411 |
+| microburst.vm                            |                           |            0.0.0.20240412 |
+| mimikatz.vm                              |                           |                     2.2.0 |
+| minidump.vm                              |                           |            0.0.0.20230711 |
+| nanodump.vm                              |                           |            0.0.0.20240412 |
+| nasm.vm                                  |                           |                    2.16.3 |
+| net-reactor-slayer.vm                    |                           |            6.4.0.20230621 |
+| netcat.vm                                |                           |                    1.12.0 |
+| netgpppassword.vm                        |                           |                       1.0 |
+| networkminer.vm                          |                           |                     2.9.0 |
+| nmap.vm                                  |                           |    7.93.20230418.20240102 |
+| nodejs.vm                                |                           |            0.0.0.20240516 |
+| notepadplusplus.vm                       |                           |                     8.6.7 |
+| notepadpp.plugin.compare.vm              |                           |                     2.0.2 |
+| notepadpp.plugin.jstool.vm               |                           |                  1.2312.0 |
+| notepadpp.plugin.xmltools.vm             |                           |            3.1.1.20231219 |
+| npcap.vm                                 |                           |                      1.79 |
+| obfuscator-io-deobfuscator.vm            |                           |            0.0.0.20240514 |
+| offvis.vm                                |                           |            1.0.0.20240411 |
+| ollydbg.plugin.ollydumpex.vm             |                           |                      1.84 |
+| ollydbg.plugin.scyllahide.vm             |                           |                       1.4 |
+| ollydbg.vm                               |                           |           1.10.0.20230418 |
+| ollydbg2.plugin.ollydumpex.vm            |                           |                      1.84 |
+| ollydbg2.plugin.scyllahide.vm            |                           |                       1.4 |
+| ollydbg2.vm                              |                           |           2.01.0.20230418 |
+| onenoteanalyzer.vm                       |                           |            0.0.0.20240226 |
+| openjdk.vm                               |                           |            0.0.0.20240202 |
+| openvpn.vm                               |                           |           2.6.10.20240527 |
+| outflank-c2-tool-collection.vm           |                           |            0.0.0.20240412 |
+| payloadsallthethings.vm                  |                           |            0.0.0.20240412 |
+| pdbresym.vm                              |                           |                     1.3.4 |
+| pdbs.pdbresym.vm                         |                           |            0.0.0.20240417 |
+| pdfstreamdumper.vm                       |                           |          0.9.634.20240226 |
+| peanatomist.vm                           |                           |        0.2.11931.20240411 |
+| pebear.vm                                |                           |            0.6.7.20240208 |
+| pecmd.vm                                 |                           |            1.5.0.20240411 |
+| peid.vm                                  |                           |           0.95.0.20240411 |
+| pesieve.vm                               |                           |            0.3.9.20240305 |
+| pestudio.vm                              |                           |           9.58.0.20240411 |
+| petitpotam.vm                            |                           |            0.0.0.20240412 |
+| pkg-unpacker.vm                          |                           |            1.0.0.20240419 |
+| pma-labs.vm                              |                           |            0.0.0.20240411 |
+| powercat.vm                              |                           |            0.0.0.20240217 |
+| powermad.vm                              |                           |            0.0.0.20240412 |
+| powersploit.vm                           |                           |            0.0.0.20240412 |
+| powerupsql.vm                            |                           |            0.0.0.20240412 |
+| powerzure.vm                             |                           |            0.0.0.20240412 |
+| procdot.vm                               |                           |                   1.22.57 |
+| processdump.vm                           |                           |            2.1.1.20240217 |
+| psnotify.vm                              |                           |            0.2.4.20231020 |
+| putty.vm                                 |                           |                    0.81.0 |
+| python3.vm                               |                           |            0.0.0.20231019 |
+| rbcmd.vm                                 |                           |            1.5.0.20240411 |
+| recentfilecacheparser.vm                 |                           |            1.5.0.20240411 |
+| recmd.vm                                 |                           |            2.0.0.20240507 |
+| regcool.vm                               |                           |            0.0.0.20240411 |
+| registry_explorer.vm                     |                           |            2.0.0.20240411 |
+| regshot.vm                               |                           |            1.9.1.20240411 |
+| reg_export.vm                            |                           |            1.3.0.20240217 |
+| resourcehacker.vm                        |                           |            0.0.0.20240423 |
+| rla.vm                                   |                           |            2.0.0.20240507 |
+| routesixtysink.vm                        |                           |            0.0.0.20240412 |
+| rpcview.vm                               |                           |            0.3.1.20240411 |
+| rubeus.vm                                |                           |            2.3.1.20240412 |
+| rundotnetdll.vm                          |                           |            2.2.0.20240411 |
+| safetykatz.vm                            |                           |            0.0.0.20240412 |
+| sbecmd.vm                                |                           |            2.0.0.20240411 |
+| scdbg.vm                                 |                           |            0.0.0.20240411 |
+| sclauncher.vm                            |                           |                     0.0.5 |
+| sclauncher64.vm                          |                           |                     0.0.5 |
+| sdb_explorer.vm                          |                           |            2.0.0.20240411 |
+| seatbelt.vm                              |                           |            1.2.0.20240412 |
+| seclists.vm                              |                           |         2024.1.0.20240412 |
+| setdllcharacteristics.vm                 |                           |            0.0.1.20240411 |
+| sfextract.vm                             |                           |                     2.1.0 |
+| sharpcliphistory.vm                      |                           |                       1.0 |
+| sharpdpapi.vm                            |                           |           1.11.3.20240412 |
+| sharpdump.vm                             |                           |            0.0.0.20240412 |
+| sharpexec.vm                             |                           |            0.0.0.20240412 |
+| sharphound.vm                            |                           |                     2.4.1 |
+| sharplaps.vm                             |                           |                       1.1 |
+| sharpsecdump.vm                          |                           |            0.0.0.20240412 |
+| sharpup.vm                               |                           |            0.0.0.20240412 |
+| sharpview.vm                             |                           |            0.0.0.20240412 |
+| sharpwmi.vm                              |                           |            0.0.0.20240412 |
+| shellbags_explorer.vm                    |                           |            2.0.0.20240411 |
+| shellcode_launcher.vm                    |                           |            0.0.0.20240217 |
+| situational-awareness-bof.vm             |                           |            0.0.0.20240412 |
+| sliver.vm                                |                           |                    1.5.42 |
+| snaffler.vm                              |                           |                   1.0.150 |
+| spoolsample.vm                           |                           |            0.0.0.20240412 |
+| sqlecmd.vm                               |                           |            1.0.0.20240411 |
+| sqlitebrowser.vm                         |                           |                    3.12.2 |
+| sqlrecon.vm                              |                           |                       3.3 |
+| srumecmd.vm                              |                           |            0.5.1.20240411 |
+| statistically-likely-usernames.vm        |                           |            0.0.0.20240412 |
+| stracciatella.vm                         |                           |            0.7.0.20240412 |
+| streamdivert.vm                          |                           |            1.1.0.20240411 |
+| sumecmd.vm                               |                           |            0.5.2.20240411 |
+| sysinternals.vm                          |                           |            0.0.0.20240306 |
+| systeminformer.vm                        |                           |                  3.0.7645 |
+| syswhispers2.vm                          |                           |            0.0.0.20240412 |
+| syswhispers3.vm                          |                           |            0.0.0.20240412 |
+| teamfiltration.vm                        |                           |            3.5.0.20240411 |
+| telnet.vm                                |                           |            0.0.0.20230317 |
+| testdisk.vm                              |                           |            7.2.0.20240516 |
+| timeline_explorer.vm                     |                           |            2.0.0.20240507 |
+| tor-browser.vm                           |                           |                   13.0.15 |
+| total-registry.vm                        |                           |            0.9.7.20240228 |
+| trustedsec-remote-ops-bof.vm             |                           |            0.0.0.20240531 |
+| unhook-bof.vm                            |                           |            0.0.0.20240412 |
+| uniextract2.vm                           |                           |            2.0.0.20240411 |
+| upx.vm                                   |                           |                     4.2.4 |
+| vbdec.vm                                 |                           |          1.0.917.20240217 |
+| vcbuildtools.vm                          |                           |            0.0.0.20240217 |
+| vcredist140.vm                           |                           |            0.0.0.20231019 |
+| visualstudio.vm                          |                           |           17.6.1.20240217 |
+| vnc-viewer.vm                            |                           |                     7.7.0 |
+| vscmount.vm                              |                           |            1.5.0.20240411 |
+| vscode.vm                                |                           |                    1.89.1 |
+| whisker.vm                               |                           |            0.0.0.20240412 |
+| windbg.vm                                |                           |                     0.0.0 |
+| windows-terminal.vm                      |                           |       1.19.10573.20240402 |
+| windump.vm                               |                           |                       0.3 |
+| winscp.vm                                |                           |                     6.3.3 |
+| wireshark.vm                             |                           |                     4.2.5 |
+| wmimplant.vm                             |                           |            0.0.0.20240125 |
+| wxtcmd.vm                                |                           |            1.0.0.20240411 |
+| x64dbg.plugin.dbgchild.vm                |                           |                        10 |
+| x64dbg.plugin.ollydumpex.vm              |                           |                      1.84 |
+| x64dbg.plugin.scyllahide.vm              |                           |                       1.4 |
+| x64dbg.plugin.x64dbgpy.vm                |                           |           1.0.59.20240124 |
+| x64dbg.vm                                |                           |                2024.04.11 |
+| yara.vm                                  |                           |                     4.5.1 |
