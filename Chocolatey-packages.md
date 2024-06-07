@@ -86,8 +86,33 @@ The description should be short and not include version specific details or othe
 Authors of the software comma separated.
 
 ### dependencies
-`common.vm` should be included in the dependencies for every package. Fix all dependencies to avoid that an update breaks the package. For example:
+`common.vm` should be included in the dependencies for every package. To require a minimum version (for example because the package uses a newly introduced function), use the following syntax which requires `common.vm >= 0.0.0.20240607`:
+```
+<dependency id="common.vm" version="0.0.0.20240607" />
+```
+
+
+
+Fix dependencies to avoid that an update breaks the package, use the following syntax which requires the exact version`0.0.0.20240607` of `notepadplusplus`:
 
 ```
 <dependency id="notepadplusplus" version="[8.4.5]" />
 ```
+Ensure you do not use a fix version for common (using brackets) or any other package that could cause a conflict or circular dependency.
+
+
+For dependencies that are not likely to break with minor updates and that are required by many packages, we have introduced special metapackages with a relaxed version fixed to prevent dependency incompatibilities. Ensure you use the special metapackages instead of using the package their install directly. For example:
+- [`python3.vm`](https://github.com/mandiant/VM-Packages/blob/main/packages/python3.vm/python3.vm.nuspec): `<dependency id="python3" version="[3.10.0, 3.11.0)" />`
+- [`nodejs.vm`](https://github.com/mandiant/VM-Packages/blob/a6b9dcaaf3c46ebb94d488476d5490218139336d/packages/nodejs.vm/nodejs.vm.nuspec): `<dependency id="nodejs" version="[20.7.0, 20.8.0)" />`
+
+For some dependencies that get updated often without improving the tool functionality, we also use a relaxed fixed version to prevent our bot from updating them as the updates are very noisy. Examples:
+- [`sfextract.vm`](https://github.com/mandiant/VM-Packages/blob/a6b9dcaaf3c46ebb94d488476d5490218139336d/packages/sfextract.vm/sfextract.vm.nuspec): `<dependency id="dotnet-6.0-sdk" version="[6.0.400, 6.1)" />`
+
+See [NuGet version ranges documentation](https://learn.microsoft.com/en-us/nuget/concepts/package-versioning?tabs=semver20sort#version-ranges) for more information.
+
+
+
+
+
+
+
