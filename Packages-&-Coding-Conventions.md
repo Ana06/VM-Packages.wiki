@@ -20,7 +20,7 @@ All packages should depend on the package `common.vm` and import its module `vm.
 
 ## Script to Generate Package Templates
 
-In order to use the `VM-` functions and keep the code consistent, use the package template generation script [create_package_template.py](https://github.com/mandiant/VM-Packages/blob/main/scripts/utils/create_package_template.py). The script can automate the creating of many package types and provides an initial file setup for the rest. Use the following command to get more information about usage and available options:
+In order to easily use the `VM-` functions and keep the code consistent, use the package template generation script [create_package_template.py](https://github.com/mandiant/VM-Packages/blob/main/scripts/utils/create_package_template.py). The script can automate the creating of many package types and provides an initial file setup for the rest. Use the following command to get more information about usage and available options:
 ```
 python3 scripts/utils/create_package_template.py  --help
 ```
