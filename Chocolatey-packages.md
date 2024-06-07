@@ -93,7 +93,7 @@ Authors of the software comma separated.
 
 
 
-Fix dependencies to avoid that an update breaks the package. For example, the following syntax requires the exact version`0.0.0.20240607` of `notepadplusplus`:
+In general, fix dependencies to avoid that an update breaks the package. For example, the following syntax requires the exact version`0.0.0.20240607` of `notepadplusplus`:
 
 ```
 <dependency id="notepadplusplus" version="[8.4.5]" />
@@ -101,7 +101,7 @@ Fix dependencies to avoid that an update breaks the package. For example, the fo
 Ensure you do not use a fix version for `common.vm` (using brackets) or any other package that could cause a conflict or circular dependency.
 
 
-For dependencies that are not likely to break with minor updates and that are required by many packages, we have introduced special metapackages with a relaxed version fixed to prevent dependency incompatibilities. Ensure you use the special metapackages instead of using the package their install directly. For example:
+For dependencies that are not likely to break with minor updates and that are required by many packages, we have introduced special metapackages with a relaxed version fixed to prevent dependency incompatibilities. Ensure you use the special metapackages instead of using the package they install directly. For example:
 - [`python3.vm`](https://github.com/mandiant/VM-Packages/blob/main/packages/python3.vm/python3.vm.nuspec): `<dependency id="python3" version="[3.10.0, 3.11.0)" />`
 - [`nodejs.vm`](https://github.com/mandiant/VM-Packages/blob/a6b9dcaaf3c46ebb94d488476d5490218139336d/packages/nodejs.vm/nodejs.vm.nuspec): `<dependency id="nodejs" version="[20.7.0, 20.8.0)" />`
 
