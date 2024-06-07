@@ -5,7 +5,7 @@ All packages should depend on the package `common.vm` and import its module `vm.
 
 [vm.common/vm.common.psm1](https://github.com/mandiant/VM-packages/blob/main/packages/common.vm/tools/vm.common/vm.common.psm1) defines functions that start with `VM-` to reuse code among packages and make package creation easier. The `VM-` functions muss be used when possible. Other code structure and variables names should be kept similar to the one in the existent `VM-` functions and packages.
 
-# Script to Generate Package Templates
+# Script to Generate Packages
 
 In order to easily use the `VM-` functions and keep the code consistent, use the package template generation script [create_package_template.py](https://github.com/mandiant/VM-Packages/blob/main/scripts/utils/create_package_template.py). The script can automate the creating of many package types and provides an initial file setup for the rest. Use the following command to get more information about usage and available options:
 ```
