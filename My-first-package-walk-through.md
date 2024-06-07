@@ -1,26 +1,18 @@
 You're missing a good analysis tools in this package repository?
-See below on how you can create the package via a GitHub issue or manually with the support of a package template script.
+You can create the package via a GitHub issue or manually with the support of a package template script!
+Manual package creation is the more versatile, but requires that you are familiar with the package structure and installation functions.
+The issue driven package creation, allows you to propose a tool by just opening an issue, which in many cases can be automatically converted into a package and released (by pushing it to MyGet).
+For more details on how to contribute please see the other [Wiki pages](https://github.com/mandiant/VM-Packages/wiki).
 
-Manual package creation is the more versatile route and could lead to faster results if you're already familiar with the package structure and installation functions.
-
-However, the issue driven package creation, can fully streamline the addition of a new tool. In the best case:
-* You submit an issue with the required package metadata
-* A package pull request gets automatically created, after a maintainer approves it
-* The package gets tested and pushed to the package feed
-
-For more details on how to contribute please see the other [Wiki pages](https://github.com/mandiant/VM-Packages/wiki/).
-
-# Legal
+## Legal
 To adhere to distribution rights, we only use packages that obtain files from the web at runtime and install them. No package in this project is self-contained (i.e., they do NOT contain the actual binaries).
-See [this page](https://docs.chocolatey.org/en-us/information/legal) for Chocolatey's legal details.
+See [Chocolatey's legal documentation](https://docs.chocolatey.org/en-us/information/legal) for more details.
 
 # Automatic package pull request via new issue
 * Go to [Issues](https://github.com/mandiant/VM-Packages/issues) - [New Issue](https://github.com/mandiant/VM-Packages/issues/new/choose)
 * Select the appropriate package type
-  * For packages that install another package via dependencies select "NEW METAPACKAGE"
-  * For all other packages select "NEW PACKAGE"
 * Fill out the required fields
-  * For the URL please prefer a link that is version specific and unlikely to change (this reduces maintenance) 
+  * For the URL please prefer a link that is version specific and unlikely to change (this prevents that the packages breaks with an update) 
 * Submit your new issue
 * A maintainer will review your submission and label it for automatic package creation
   * The automated processing includes linting and testing
