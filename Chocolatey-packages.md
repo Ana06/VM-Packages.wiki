@@ -86,14 +86,14 @@ The description should be short and not include version specific details or othe
 Authors of the software comma separated.
 
 ### dependencies
-`common.vm` should be included in the dependencies for every package. To require a minimum version (for example because the package uses a newly introduced function), use the following syntax which requires `common.vm >= 0.0.0.20240607`:
+`common.vm` should be included in the dependencies for every package. Specify the version if you require a minimum version (for example because the package uses a newly introduced function). For example, the following syntax requires `common.vm >= 0.0.0.20240607`:
 ```
 <dependency id="common.vm" version="0.0.0.20240607" />
 ```
 
 
 
-Fix dependencies to avoid that an update breaks the package, use the following syntax which requires the exact version`0.0.0.20240607` of `notepadplusplus`:
+Fix dependencies to avoid that an update breaks the package. For example, the following syntax requires the exact version`0.0.0.20240607` of `notepadplusplus`:
 
 ```
 <dependency id="notepadplusplus" version="[8.4.5]" />
