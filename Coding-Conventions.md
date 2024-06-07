@@ -1,30 +1,17 @@
-This repository contains the source code for the [Chocolatey](https://chocolatey.org) packages supporting the following analysis environment projects:
-* [FLARE VM](https://github.com/mandiant/flare-vm)
-* [CommandoVM](https://github.com/mandiant/commando-vm)
-
-# Chocolatey Packages
-Read Chocolatey documentation to learn about [what Chocolatey packages are](https://docs.chocolatey.org/en-us/getting-started#what-are-chocolatey-packages) and about the [general package creation proces](https://docs.chocolatey.org/en-us/create/create-packages).
-
-Packages consist of three main files:
-1. `.nuspec` - package description in XML format
-2. `chocolateyinstall.ps1` - PowerShell script to install a package
-3. `chocolateyuninstall.ps1` - PowerShell script to uninstall a package
-
-# Coding Conventions
-## `common.vm` dependency
+# `common.vm` dependency
 All packages should depend on the package `common.vm` and import its module `vm.common` near the top of the code via:
 
 > Import-Module vm.common -Force -DisableNameChecking
 
 [vm.common/vm.common.psm1](https://github.com/mandiant/VM-packages/blob/main/packages/common.vm/tools/vm.common/vm.common.psm1) defines functions that start with `VM-` to reuse code among packages and make package creation easier. The `VM-` functions muss be used when possible. Other code structure and variables names should be kept similar to the one in the existent `VM-` functions and packages.
 
-## Script to Generate Package Templates
+# Script to Generate Package Templates
 
 In order to easily use the `VM-` functions and keep the code consistent, use the package template generation script [create_package_template.py](https://github.com/mandiant/VM-Packages/blob/main/scripts/utils/create_package_template.py). The script can automate the creating of many package types and provides an initial file setup for the rest. Use the following command to get more information about usage and available options:
 ```
 python3 scripts/utils/create_package_template.py  --help
 ```
-## Error Handling
+# Error Handling
 Package installers should set their error preferences to `Stop` when possible to ensure Chocolatey is notified of errors and that the packaged failed to install. This should be the first line of an installer (e.g., `chocolateyinstall.ps1`):
 
 ```PowerShell
@@ -65,7 +52,7 @@ Join-Path $toolDir 'x64dbgpy.h' -Resolve | Out-Null
 VM-Assert-Path (Join-Path $toolDir 'x64dbgpy.h')
 ```
 
-## ZIP Files Cleanup Previous Files
+# ZIP Files Cleanup Previous Files
 If installing the contents of a ZIP file (i.e., using `Install-ChocolateyZipPackage`) preface the installation with the line of code below to assist potential upgrades:
 
 ```PowerShell
@@ -74,14 +61,14 @@ VM-Remove-PreviousZipPackage ${Env:chocolateyPackageFolder}
 
 The helper function above reads a `.txt` file within the Chocolatey package folder that lists line by line the location of each file copied to disk from the installed ZIP file and deletes each file. This ensures the files of the previous file are all deleted before installing the new ZIP.
 
-## Uninstalling & Updating are Best Effort
-### Uninstalling
+# Uninstalling & Updating are Best Effort
+## Uninstalling
 When uninstalling a package we do our best effort to remove everything related to the package. But this is not always possible (at least not in an easy way). Because of that, the uninstall shouldn't fail if any of the steps fail. This should be the first line of an uninstaller (e.g., `chocolateyuninstall.ps1`):
 
 ```PowerShell
 $ErrorActionPreference = 'Continue'
 ```
-### Updating
+## Updating
 
 Changing a tool of category may cause problems with updates. We discuss the package category when adding a package and we do our best effort to not change categories often and only when it really makes sense. For example:
 - We made a mistake and the category needs to be corrected
@@ -90,10 +77,10 @@ Changing a tool of category may cause problems with updates. We discuss the pack
 Note also that we are not testing updates, only new installations. Please if updating fails, make a fresh install.
 
 
-## Common Variable Names
+# Common Variable Names
 Below are common variables used throughout most of our `chocolateyinstall.ps1` files. Please reuse these names so each installer file feels and reads similar.
 
-### `$toolName`
+## `$toolName`
 The name of the tool being installed, normally different from the package name. For example `fakenet-ng.vm` (package name) vs `FakeNet-NG` (tool name).
 For example:
 
@@ -101,7 +88,7 @@ For example:
 $toolName = 'FakeNet-NG'
 ```
 
-### `$toolDir`
+## `$toolDir`
 Represents the directory where the tool is actually installed. Typically, a subdirectory inside the tools directory (i.e., `${Env:RAW_TOOLS_DIR}`); however, this can also be somewhere like `${Env:ProgramFiles}`.
 For example:
 
@@ -109,7 +96,7 @@ For example:
 $toolDir = Join-Path ${Env:RAW_TOOLS_DIR} $toolName
 ```
 
-### `$category`
+## `$category`
 The tool category. It needs to be set to a category in [categories.txt](https://github.com/mandiant/VM-Packages/blob/main/categories.txt). 
 For example:
 
@@ -119,7 +106,7 @@ $category = 'Utilities'
 
 If the package doesn 't create a shortcut in the tools directory (for example if it only installs libraries), then the package needs to be excluded in the `UsesInvalidCategory` linter.
 
-### `$shortcutDir`
+## `$shortcutDir`
 Path to a subdirectory inside the tools shortcuts directory (i.e., `${Env:TOOL_LIST_DIR}`). The subdirectory includes the tool category.
 For example:
 
@@ -127,7 +114,7 @@ For example:
 $shortcutDir = Join-Path ${Env:TOOL_LIST_DIR} $category
 ```
 
-### `$shortcut`
+## `$shortcut`
 The `.LNK` shortcut file that opens the tool. This file is located in the `$shortcutDir`.
 For example:
 
@@ -135,7 +122,7 @@ For example:
 $shortcut = Join-Path $shortcutDir "$toolName.lnk"
 ```
 
-### `$packageArgs`
+## `$packageArgs`
 Arguments used to call `Install-ChocolateyZipPackage` or `Install-ChocolateyInstallPackage`.
 For example:
 
@@ -155,16 +142,16 @@ Some tools are command-line tools that we execute using a proxy such as `cmd.exe
 ### `$executablePath`
 Path to the tool's executable file. Generally used as the target of a shortcut and tool's file path added to the PATH.
 
-## `$executableIcon`
+### `$executableIcon`
 Path to the tool's icon. If the tool executable has an icon within its resource section, you can reuse the tool's path `$executablePath`.
 
-## `$executableCmd`
+### `$executableCmd`
 Proxy to execute the tool's executable. For example:
 ```
 $executableCmd = Join-Path ${Env:WinDir} "system32\cmd.exe" -Resolve
 ```
 
-## `$executableDir`
+### `$executableDir`
 Working directory to execute the tool from.
 
 
