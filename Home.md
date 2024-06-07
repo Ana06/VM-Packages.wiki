@@ -16,7 +16,7 @@ Ensure you check our documentation when starting contributing to the project:
 * **[[My first package walk through]]**
 * **[[Testing]]**
   * [Continuous Integration (CI) Testing](Testing#continuous-integration-ci-testing)
-  * [Local testing](Testing#continuous-integration-ci-testing)
+  * [Local testing](Testing#local-testing)
 
 ***
 
