@@ -1,5 +1,6 @@
 ## Documentation
 * [[Chocolatey Packages]]
+  * [Package Structure](Chocolatey-packages#nuspec)
 * [[Coding Conventions]]
 * [[Testing]]
 
