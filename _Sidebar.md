@@ -9,7 +9,7 @@
   * [Uninstalling & Updating are Best Effort](Coding-Conventions#uninstalling--updating-are-best-effort)
   * [ZIP Files Cleanup](Coding-Conventions#zip-files-cleanup)
   * [Common Variable Names](Coding-Conventions#common-variable-names)
-* [[My first package walk through]]
+* **[[My first package walk through]]**
 * **[[Testing]]**
 
 ***
