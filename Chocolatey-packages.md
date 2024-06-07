@@ -7,8 +7,8 @@ Read Chocolatey documentation to learn about [what Chocolatey packages are](http
 # Package Structure
 Packages consist of:
 
-1. Tool directory with the naming convention `toolname.vm` or `tool-name.vm`
-2. Within this directory:
+1. The tool directory with the naming convention `toolname.vm` or `tool-name.vm`
+2. Within the tool directory:
     1. A [nuspec file](#nuspec) named as the tool directory with the `.nuspec` extension pre-prended (`toolname.vm.nuspec` or `tool-name.vm.nuspec`)
     2. A directory named `tools`
 3. Within the `tools` directory:
