@@ -1,32 +1,15 @@
 # Continuous Integration (CI) Testing
-In every pull request (PR), the  [`ci.yml` GitHub workflow](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) runs the following tests:
+In every pull request (PR), the  [`ci.yml`](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) GitHub workflow runs the following tests:
 - **Linting** - To ensure new scripts and packages meet our code and structure requirements we run two linters:
   - The PowerShell script [`scripts\test\lint.ps1`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1), which runs [PSScriptAnalyzer](https://github.com/PowerShell/PSScriptAnalyzer), a static code checker for PowerShell.
-  - The Python script [`scripts\test\lint.py`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) which checks that some of our [code conventions](Code-Conventions) are followed.
+  - The Python script [`scripts\test\lint.py`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) which checks that some of our [coding conventions](Coding-Conventions) are followed.
 - **Package installation** - To ensure packages install successfully we run the PowerShell script `scripts/test/test_install.ps1` which uses `choco install` to install all modified packages.
 
-The tests need to succeed to merge the PR. Once the PR is merged, the  [`ci.yml` GitHub workflow](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) automatically pushes the packages to the [MyGet `vm-packages` packages feed](https://www.myget.org/feed/Packages/vm-packages). This means they're immediately available to be installed in everyone's VM. 
-
-## Linting
-To ensure new scripts and packages meet our code and structure requirements we run two linters:
-- Lint PowerShell code: `PS scripts\test\lint.ps1` (requires [PSScriptAnalyzer](https://github.com/PowerShell/PSScriptAnalyzer), see [lint.ps1](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) on how to install it using `choco`)
-- Lint all packages `python scripts\test\lint.py packages`
-
-## Package installation
-Use the provided script to ensure packages build and install correctly. This requires `choco` to be installed either via [FLARE VM](https://github.com/mandiant/flare-vm) or one of the [standard installation methods](https://chocolatey.org/install).
-- `PS scripts/test/test_install.ps1 "common.vm <package.vm>"`
-  - run as Administrator to ensure all functions can run
-  - the script expects to find the package directory relative to the current path, i.e. `.\packages\` must exist
-
-# Package uninstallation
-While uninstalling packages is best-effort please test it using the provided script:
-- `PS scripts/test/test_uninstall.ps1 <package.vm>`
-
-
-**When adding or modifying a package (and when reviewing a package addition/modification), it is important to test the changes locally. Our test suite runs several linters and tests that the package is installed, but it doesn't start the tool to ensure it works correctly.** Uninstalling is best-effort and we are not testing uninstalling in our our CI, please test it also locally. See next section to set up local testing.
-
+The tests need to succeed to merge the PR. Once the PR is merged, the  [`ci.yml`](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) GitHub workflow automatically pushes the packages to the [MyGet `vm-packages` packages feed](https://www.myget.org/feed/Packages/vm-packages). This means they're immediately available to be installed in everyone's VM. 
 
 # Local testing
+
+**When adding or modifying a package (and when reviewing a package addition/modification), it is important to test the changes locally. Our test suite runs several linters and tests that the package is installed, but it doesn't start the tool to ensure it works correctly.** Uninstalling is best-effort and we are not testing uninstalling in our our CI, please test it also locally.
 
 The best way to test packages is to install the `installer.vm` package with few or no packages in a fresh Windows VM. An easy way to achieve this is to perform a minimal installation of FLARE-VM.
 
