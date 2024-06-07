@@ -4,11 +4,6 @@ This repository contains the source code for the [Chocolatey](https://chocolatey
 
 Read Chocolatey documentation to learn about [what Chocolatey packages are](https://docs.chocolatey.org/en-us/getting-started#what-are-chocolatey-packages) and about the [general package creation proces](https://docs.chocolatey.org/en-us/create/create-packages).
 
-Packages consist of three main files:
-1. `.nuspec` - package description in XML format
-2. `chocolateyinstall.ps1` - PowerShell script to install a package
-3. `chocolateyuninstall.ps1` - PowerShell script to uninstall a package
-
 # Package Structure
 Packages consist of:
 
@@ -21,9 +16,9 @@ Packages consist of:
     2. A file named `chocolateyuninstall.ps1`
 
 Below is an overview of what each file is for:
-- [nuspec file](#nuspec) contains metadata about the tool your package will download and install
-- `chocolateyinstall.ps1` contains the instructions for how to download and install your tool
-- `chocolateyuninstall.ps1` contains the instructions for how to uninstall your tool
+- [nuspec file](#nuspec): package description in XML format
+- `chocolateyinstall.ps1`: PowerShell script with instructions to download and install your tool
+- `chocolateyuninstall.ps1`: PowerShell script with instructions to uninstall your tool
 
 A tool package should use directories and files using all lowercase names.
 
