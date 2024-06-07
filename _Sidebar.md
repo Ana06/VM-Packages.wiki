@@ -1,9 +1,7 @@
 ## Documentation
-* [[Packages & Coding Conventions]]
-* [[Package Structure]]
+* [[Chocolatey Packages]]
+* [[Coding Conventions]]
 * [[Testing]]
-
-
 
 ***
 
