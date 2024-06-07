@@ -77,6 +77,15 @@ VM-Remove-PreviousZipPackage ${Env:chocolateyPackageFolder}
 
 The helper function above reads a `.txt` file within the Chocolatey package folder that lists line by line the location of each file copied to disk from the installed ZIP file and deletes each file. This ensures the files of the previous file are all deleted before installing the new ZIP.
 
+# Small pull requests
+
+In general, atomic/small changes make reviewing pull requests (PRs) easier/faster. In VM-Packages, we automatically test packages after merging a PR and push/release them to MyGet if all the packages in the PR succeed. It could happen that a package break between the CI run in the PR and the merge run, which would cause all packages to not be pushed/released to MyGet. Because of that, it is important to avoid updating/adding many packages in the same PR, specially if the changes could be split in several PRs.
+
+Because of the same reasons, ensure the CI in PRs run in the same day before merging it, specially if many packages are updated at the same time.
+
+Note we check for version mitmatches daily and document the results in the [[MyGet Version Mismatches]] Wiki page to ensure we are aware of the described failures.
+
+
 # Common Variable Names
 Below are common variables used throughout most of our `chocolateyinstall.ps1` files. Please reuse these names so each installer file feels and reads similar.
 
