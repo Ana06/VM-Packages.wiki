@@ -8,6 +8,7 @@
   * [Error Handling](Coding-Conventions#error-handling)
   * [Uninstalling & Updating are Best Effort](Coding-Conventions#uninstalling--updating-are-best-effort)
   * [ZIP Files Cleanup](Coding-Conventions#zip-files-cleanup)
+  * [Small pull requests](Coding-Conventions#small-pull-requests)
   * [Common Variable Names](Coding-Conventions#common-variable-names)
 * **[[My first package walk through]]**
 * **[[Testing]]**
@@ -17,12 +18,10 @@
 ***
 
 ## Daily testing
+
+We run two test daily and store the results in the following two Wiki pages:
 * **[[Daily Failures]]**
 * **[MyGet Mismatches](MyGet-Version-Mismatches)**
 
 ***
-
-
- 
-
 
