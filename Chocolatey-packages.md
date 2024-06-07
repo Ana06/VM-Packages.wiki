@@ -25,6 +25,15 @@ A tool package should use directories and files using all lowercase names.
 The following section documents the structure of the [nuspec file](#nuspec) file. Check also the [[Coding Conventions]] page.
 
 # nuspec
+
+Our packages are expected to be installed automatically by a script, so simplicity and maintainability are more important than providing detailed information in the `.nuspec` file.
+Because of that, the `.nuspec` file must only contain the fields below:
+- [id](#id)
+- [version](#version)
+- [description](#description)
+- [authors](#authors)
+- [dependencies](#dependencies)
+
 ## Template
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -42,14 +51,6 @@ The following section documents the structure of the [nuspec file](#nuspec) file
 ```
 
 ## Fields
-Our packages are expected to be installed automatically by a script, so simplicity and maintainability are more important than providing detailed information in the `.nuspec` file.
-Because of that, the `.nuspec` file must only contain the fields below:
-- id
-- version
-- description
-- authors
-- dependencies
-
 ### id
 The `id` should have the following format: `toolName.vm`
 
