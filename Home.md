@@ -12,6 +12,7 @@ Ensure you check our documentation when starting contributing to the project:
   * [Error Handling](Coding-Conventions#error-handling)
   * [Uninstalling & Updating are Best Effort](Coding-Conventions#uninstalling--updating-are-best-effort)
   * [ZIP Files Cleanup](Coding-Conventions#zip-files-cleanup)
+  * [Small pull requests](
   * [Common Variable Names](Coding-Conventions#common-variable-names)
 * **[[My first package walk through]]**
 * **[[Testing]]**
