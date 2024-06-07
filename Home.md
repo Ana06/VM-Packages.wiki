@@ -15,6 +15,8 @@ Ensure you check our documentation when starting contributing to the project:
   * [Common Variable Names](Coding-Conventions#common-variable-names)
 * **[[My first package walk through]]**
 * **[[Testing]]**
+  * [Continuous Integration (CI) Testing](Testing#continuous-integration-ci-testing)
+  * [Local testing](Testing#continuous-integration-ci-testing)
 
 ***
 
