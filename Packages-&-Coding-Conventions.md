@@ -2,6 +2,7 @@ This repository contains the source code for the [Chocolatey](https://chocolatey
 * [FLARE VM](https://github.com/mandiant/flare-vm)
 * [CommandoVM](https://github.com/mandiant/commando-vm)
 
+# Chocolatey Packages
 Read Chocolatey documentation to learn about [what Chocolatey packages are](https://docs.chocolatey.org/en-us/getting-started#what-are-chocolatey-packages) and about the [general package creation proces](https://docs.chocolatey.org/en-us/create/create-packages).
 
 Packages consist of three main files:
@@ -9,8 +10,8 @@ Packages consist of three main files:
 2. `chocolateyinstall.ps1` - PowerShell script to install a package
 3. `chocolateyuninstall.ps1` - PowerShell script to uninstall a package
 
-
-# `common.vm` dependency
+# Coding Conventions
+## `common.vm` dependency
 All packages should depend on the package `common.vm` and import its module `vm.common` near the top of the code via:
 
 > Import-Module vm.common -Force -DisableNameChecking
@@ -69,5 +70,81 @@ When uninstalling a package we do our best effort to remove everything related t
 
 ```PowerShell
 $ErrorActionPreference = 'Continue'
+```
+## Updating is Best Effort
+
+Changing a tool of category may cause problems with updates. We discuss the package category when adding a package and we do our best effort to not change categories often and only when it really makes sense. For example:
+- We made a mistake and the category needs to be corrected
+- We have man tools that would qualify for a new category and help making existent categories easier to navigate.
+
+Note also that we are not testing updates, only new installations. Please if updating fails, make a fresh install.
+
+## ZIP Files Cleanup Previous Files
+If installing the contents of a ZIP file (i.e., using `Install-ChocolateyZipPackage`) preface the installation with the line of code below to assist potential upgrades:
+
+```PowerShell
+VM-Remove-PreviousZipPackage ${Env:chocolateyPackageFolder}
+```
+
+The helper function above reads a `.txt` file within the Chocolatey package folder that lists line by line the location of each file copied to disk from the installed ZIP file and deletes each file. This ensures the files of the previous file are all deleted before installing the new ZIP.
+
+## Common Variable Names
+Below are common variables used throughout most of our `chocolateyinstall.ps1` files. Please reuse these names so each installer file feels and reads similar.
+
+### `$toolName`
+The name of the tool being installed, normally different from the package name. For example `fakenet-ng.vm` (package name) vs `FakeNet-NG` (tool name).
+For example:
+
+```PowerShell
+$toolName = 'FakeNet-NG'
+```
+
+### `$toolDir`
+Represents the directory where the tool is actually installed. Typically, a subdirectory inside the tools directory (i.e., `${Env:RAW_TOOLS_DIR}`); however, this can also be somewhere like `${Env:ProgramFiles}`.
+For example:
+
+```PowerShell
+$toolDir = Join-Path ${Env:RAW_TOOLS_DIR} $toolName
+```
+
+### `$category`
+The tool category. It needs to be set to a category in [categories.txt](https://github.com/mandiant/VM-Packages/blob/main/categories.txt). 
+For example:
+
+```PowerShell
+$category = 'Utilities'
+```
+
+If the package doesn 't create a shortcut in the tools directory (for example if it only installs libraries), then the package needs to be excluded in the `UsesInvalidCategory` linter.
+
+### `$shortcutDir`
+Path to a subdirectory inside the tools shortcuts directory (i.e., `${Env:TOOL_LIST_DIR}`). The subdirectory includes the tool category.
+For example:
+
+```PowerShell
+$shortcutDir = Join-Path ${Env:TOOL_LIST_DIR} $category
+```
+
+### `$shortcut`
+The `.LNK` shortcut file that opens the tool. This file is located in the `$shortcutDir`.
+For example:
+
+```PowerShell
+$shortcut = Join-Path $shortcutDir "$toolName.lnk"
+```
+
+### `$packageArgs`
+Arguments used to call `Install-ChocolateyZipPackage` or `Install-ChocolateyInstallPackage`.
+For example:
+
+```PowerShell
+$packageArgs = @{
+  packageName   = ${Env:ChocolateyPackageName}
+  unzipLocation = $toolDir
+  url           = $url
+  checksum      = $checksum
+  checksumType  = 'sha256'
+}
+Install-ChocolateyZipPackage @packageArgs
 ```
 
