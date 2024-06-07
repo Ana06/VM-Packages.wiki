@@ -4,6 +4,8 @@ Manual package creation is the more versatile, but requires that you are familia
 The issue driven package creation, allows you to propose a tool by just opening an issue, which in many cases can be automatically converted into a package and released (by pushing it to MyGet).
 For more details on how to contribute please see the other [Wiki pages](https://github.com/mandiant/VM-Packages/wiki).
 
+If something is not clear, you have any questions or need help, please let us know via a GitHub issue or pull request. We love to welcome new contributors to our community!
+
 ## Legal
 To adhere to distribution rights, we only use packages that obtain files from the web at runtime and install them. No package in this project is self-contained (i.e., they do NOT contain the actual binaries).
 See [Chocolatey's legal documentation](https://docs.chocolatey.org/en-us/information/legal) for more details.
@@ -11,9 +13,7 @@ See [Chocolatey's legal documentation](https://docs.chocolatey.org/en-us/informa
 # Automatic package pull request via new issue
 * Go to [Issues](https://github.com/mandiant/VM-Packages/issues) - [New Issue](https://github.com/mandiant/VM-Packages/issues/new/choose)
 * Select the appropriate package type
-* Fill out the required fields
-  * For the URL please prefer a link that is version specific and unlikely to change (this prevents that the packages breaks with an update) 
-* Submit your new issue
+* Fill out the required fields accurately & submit the issue
 * A maintainer will review your submission and label it for automatic package creation
   * The automated processing includes linting and testing
 * If changes are required, download the created branch and modify it locally
@@ -25,44 +25,15 @@ See [Chocolatey's legal documentation](https://docs.chocolatey.org/en-us/informa
   * See supported options via `$ python scripts/utils/create_package_template.py --type`
   * Also see `$python scripts/utils/create_package_template.py -h` for detailed usage information
 * See required arguments via `$ python scripts/utils/create_package_template.py --type <package_type>`
-* Provide required arguments, for example for:
-  * Type `METAPACKAGE`
-  ```
-  $ python scripts/utils/create_package_template.py \
-    --type METAPACKAGE \
-    --pkg_name dnspyex \
-    --tool_name dnSpyEx \
-    --version 6.2.0 \
-    --category dotNet \
-    --authors '0xd4d, ElektroKill' \
-    --description 'dnSpyEx is ...' \
-    --dependency 'dnSpyEx' \
-    --shim_path 'bin\dnSpy.exe'
-  ``` 
-  * Type `ZIP_EXE`
-  ```
-  $ python scripts/utils/create_package_template.py \
-    --type ZIP_EXE \
-    --pkg_name floss \
-    --tool_name flare-floss \
-    --version 2.1.0 \
-    --authors Mandiant \
-    --description 'FLOSS ...' \
-    --category Utilities \
-    --target_url https://github.com/mandiant/flare-floss/releases/download/v2.1.0/floss-v2.1.0-windows.zip \
-    --target_hash 925df10403b45e29914e44ac50d92d762b2b2499c11cdd1801888aac95b53eb7
-  ```
+* Provide required arguments
   * Alternatively, use the `--raw` option to create package template files using placeholder data
 * Ensure scripts and package meet code and structure requirements
   * See the [Wiki](https://github.com/mandiant/VM-Packages/wiki/)
   * Lint PowerShell code: `PS scripts/test/lint.ps1` (requires `psscriptanalyzer`, see `lint.ps1` contents)
   * Lint all packages `$ python scripts/test/lint.py packages`
-* Test package installation
-  * `PS scripts/test/test_install.ps1 "common.vm <package>"`
-* Test package uninstallation
-  * `PS scripts/test/test_uninstall.ps1 <package>`
-* If required: modify package to fix issues
-* Submit a pull request 
+* Test package installation and uninstallation.
+  * See [_Local Testing_ documentation](Testing#local-testing)
+* After fixing any issues, submit a pull request 
   * Lints and test run automatically for each pull request, they must succeed before pull requests can be accepted
 
 # Manual package creation based on existing package
