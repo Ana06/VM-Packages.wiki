@@ -98,7 +98,7 @@ Fix dependencies to avoid that an update breaks the package. For example, the fo
 ```
 <dependency id="notepadplusplus" version="[8.4.5]" />
 ```
-Ensure you do not use a fix version for common (using brackets) or any other package that could cause a conflict or circular dependency.
+Ensure you do not use a fix version for `common.vm` (using brackets) or any other package that could cause a conflict or circular dependency.
 
 
 For dependencies that are not likely to break with minor updates and that are required by many packages, we have introduced special metapackages with a relaxed version fixed to prevent dependency incompatibilities. Ensure you use the special metapackages instead of using the package their install directly. For example:
