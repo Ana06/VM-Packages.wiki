@@ -149,4 +149,22 @@ $packageArgs = @{
 }
 Install-ChocolateyZipPackage @packageArgs
 ```
+## Proxy Execution of a Tool
+Some tools are command-line tools that we execute using a proxy such as `cmd.exe` or `powershell.exe`. Below are some common variables used in these cases.
+
+### `$executablePath`
+Path to the tool's executable file. Generally used as the target of a shortcut and tool's file path added to the PATH.
+
+## `$executableIcon`
+Path to the tool's icon. If the tool executable has an icon within its resource section, you can reuse the tool's path `$executablePath`.
+
+## `$executableCmd`
+Proxy to execute the tool's executable. For example:
+```
+$executableCmd = Join-Path ${Env:WinDir} "system32\cmd.exe" -Resolve
+```
+
+## `$executableDir`
+Working directory to execute the tool from.
+
 
