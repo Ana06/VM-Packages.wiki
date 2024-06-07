@@ -65,20 +65,6 @@ Join-Path $toolDir 'x64dbgpy.h' -Resolve | Out-Null
 VM-Assert-Path (Join-Path $toolDir 'x64dbgpy.h')
 ```
 
-# Uninstalling is Best Effort
-When uninstalling a package we do our best effort to remove everything related to the package. But this is not always possible (at least not in an easy way). Because of that, the uninstall shouldn't fail if any of the steps fail. This should be the first line of an uninstaller (e.g., `chocolateyuninstall.ps1`):
-
-```PowerShell
-$ErrorActionPreference = 'Continue'
-```
-## Updating is Best Effort
-
-Changing a tool of category may cause problems with updates. We discuss the package category when adding a package and we do our best effort to not change categories often and only when it really makes sense. For example:
-- We made a mistake and the category needs to be corrected
-- We have man tools that would qualify for a new category and help making existent categories easier to navigate.
-
-Note also that we are not testing updates, only new installations. Please if updating fails, make a fresh install.
-
 ## ZIP Files Cleanup Previous Files
 If installing the contents of a ZIP file (i.e., using `Install-ChocolateyZipPackage`) preface the installation with the line of code below to assist potential upgrades:
 
@@ -87,6 +73,22 @@ VM-Remove-PreviousZipPackage ${Env:chocolateyPackageFolder}
 ```
 
 The helper function above reads a `.txt` file within the Chocolatey package folder that lists line by line the location of each file copied to disk from the installed ZIP file and deletes each file. This ensures the files of the previous file are all deleted before installing the new ZIP.
+
+## Uninstalling & Updating are Best Effort
+### Uninstalling
+When uninstalling a package we do our best effort to remove everything related to the package. But this is not always possible (at least not in an easy way). Because of that, the uninstall shouldn't fail if any of the steps fail. This should be the first line of an uninstaller (e.g., `chocolateyuninstall.ps1`):
+
+```PowerShell
+$ErrorActionPreference = 'Continue'
+```
+### Updating
+
+Changing a tool of category may cause problems with updates. We discuss the package category when adding a package and we do our best effort to not change categories often and only when it really makes sense. For example:
+- We made a mistake and the category needs to be corrected
+- We have man tools that would qualify for a new category and help making existent categories easier to navigate.
+
+Note also that we are not testing updates, only new installations. Please if updating fails, make a fresh install.
+
 
 ## Common Variable Names
 Below are common variables used throughout most of our `chocolateyinstall.ps1` files. Please reuse these names so each installer file feels and reads similar.
