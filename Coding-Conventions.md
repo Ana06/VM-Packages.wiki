@@ -52,14 +52,6 @@ Join-Path $toolDir 'x64dbgpy.h' -Resolve | Out-Null
 VM-Assert-Path (Join-Path $toolDir 'x64dbgpy.h')
 ```
 
-# ZIP Files Cleanup Previous Files
-If installing the contents of a ZIP file (i.e., using `Install-ChocolateyZipPackage`) preface the installation with the line of code below to assist potential upgrades:
-
-```PowerShell
-VM-Remove-PreviousZipPackage ${Env:chocolateyPackageFolder}
-```
-
-The helper function above reads a `.txt` file within the Chocolatey package folder that lists line by line the location of each file copied to disk from the installed ZIP file and deletes each file. This ensures the files of the previous file are all deleted before installing the new ZIP.
 
 # Uninstalling & Updating are Best Effort
 ## Uninstalling
@@ -76,6 +68,14 @@ Changing a tool of category may cause problems with updates. We discuss the pack
 
 Note also that we are not testing updates, only new installations. Please if updating fails, make a fresh install.
 
+# ZIP Files Cleanup
+If installing the contents of a ZIP file (i.e., using `Install-ChocolateyZipPackage`) preface the installation with the line of code below to assist potential upgrades:
+
+```PowerShell
+VM-Remove-PreviousZipPackage ${Env:chocolateyPackageFolder}
+```
+
+The helper function above reads a `.txt` file within the Chocolatey package folder that lists line by line the location of each file copied to disk from the installed ZIP file and deletes each file. This ensures the files of the previous file are all deleted before installing the new ZIP.
 
 # Common Variable Names
 Below are common variables used throughout most of our `chocolateyinstall.ps1` files. Please reuse these names so each installer file feels and reads similar.
