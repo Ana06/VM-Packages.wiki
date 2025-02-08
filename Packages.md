@@ -70,6 +70,7 @@
 | didier-stevens-beta.vm | Beta versions of Didier Stevens's software |
 | didier-stevens-suite.vm | Tools collection by Didier Stevens |
 | ezviewer.vm | Standalone, zero dependency viewer for .doc, .docx, .xls, .xlsx, .txt, .log, .rtf, .otd, .htm, .html, .mht, .csv, and .pdf. Any non-supported files are shown in a hex editor (with data interpreter!) |
+| microsoft-office.vm | Microsoft Office ProPlus2024Retail. |
 | offvis.vm | The Microsoft Office Visualization Tool (OffVis) is a tool from Microsoft that helps understanding the Microsoft Office binary file format in order to deconstruct .doc-, .xls- and .ppt-based targeted attacks. |
 | onenoteanalyzer.vm | A C# based tool for analyzing malicious OneNote documents. |
 | pdfstreamdumper.vm | PDFStreamDumper is a free, open source tool to analyze malicious PDF documents. |
@@ -297,8 +298,7 @@
 
 | Package | Description |
 |---|---|
-| 7zip-15-05.vm | 7-Zip file archiver. This version is able to extract NSIS scripts. |
-| 7zip-nsis.vm | 7-zip build with nsis script decompiling |
+| 7zip.vm | 7-zip build with nsis script decompiling |
 | cmder.vm | Metapackage for cmder |
 | cygwin.vm | Wrapper for cygwin and useful cygwin packages |
 | ipython.vm | A powerful interactive Python shell |
@@ -425,7 +425,6 @@
 
 | Package | Description |
 |---|---|
-| 7zip.vm | Metapackage for 7zip to ensure all packages use the same 7zip version. |
 | chrome.extensions.vm | A package for multiple useful chrome extensions from the Chrome webstore. |
 | common.vm | Common libraries for VM-packages |
 | debloat.vm | Debloat and performance configurations for Windows OS |
@@ -447,7 +446,6 @@
 | ida.plugin.xrefer.vm | Custom navigation interface within IDA. |
 | installer.vm | Generic installer for custom virtual machines. |
 | libraries.python3.vm | Metapackage to install common Python libraries |
-| microsoft-office.vm | Microsoft Office ProPlusRetail |
 | nodejs.vm | Metapackage for Node.js to ensure all packages use the same Node.js version. |
 | notepadpp.plugin.compare.vm | ComparePlus plugin for Notepad++ |
 | notepadpp.plugin.jstool.vm | A JavaScript (JSON) tool for Notepad++ (formerly JSMinNpp) |
