@@ -3,6 +3,7 @@ The following packages local version do not match the latest version in MyGet.
 | Package Name                             | MyGet version             | Local version             |
 |-|-|-|
 | apktool.vm                               |                    2.12.0 |                    2.11.1 |
+| bstrings.vm                              |            0.0.0.20250730 |            1.5.3.20250219 |
 | cygwin.vm                                |                     3.6.4 |                     3.6.3 |
 | exiftool.vm                              |                   13.33.0 |                   13.30.0 |
 | gobuster.vm                              |                     3.8.0 |            3.6.0.20250219 |
@@ -12,6 +13,7 @@ The following packages local version do not match the latest version in MyGet.
 | regcool.vm                               |            0.0.0.20250729 |            0.0.0.20250611 |
 | snaffler.vm                              |                   1.0.212 |                   1.0.198 |
 | sqlrecon.vm                              |                    3.10.0 |              3.9.20250219 |
+| timeline_explorer.vm                     |            0.0.0.20250730 |            2.0.0.20250219 |
 | tor-browser.vm                           |                    14.5.5 |                    14.5.3 |
 | ttd.vm                                   |                  1.11.532 |                  1.11.506 |
 | upx.vm                                   |                     5.0.2 |                     5.0.1 |
