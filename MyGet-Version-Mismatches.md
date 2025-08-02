@@ -17,6 +17,7 @@ The following packages local version do not match the latest version in MyGet.
 | notepadplusplus.vm                       |                     8.8.3 |                     8.8.1 |
 | openvpn.vm                               |           2.6.14.20250729 |                    2.6.14 |
 | pecmd.vm                                 |            1.5.0.20250730 |            1.5.0.20250219 |
+| python3.vm                               |            0.0.0.20250801 |            0.0.0.20250716 |
 | recmd.vm                                 |            2.0.0.20250730 |            2.0.0.20250219 |
 | regcool.vm                               |            0.0.0.20250729 |            0.0.0.20250611 |
 | registry_explorer.vm                     |            2.0.0.20250730 |            2.0.0.20250219 |
