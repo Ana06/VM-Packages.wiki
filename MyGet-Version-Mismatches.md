@@ -7,7 +7,7 @@ The following packages local version do not match the latest version in MyGet.
 | asar.vm                                  |            4.0.0.20250731 |                     3.4.1 |
 | binaryninja.vm                           |         4.2.6455.20250730 |         4.2.6455.20250716 |
 | bstrings.vm                              |            0.0.0.20250730 |            1.5.3.20250219 |
-| common.vm                                |            0.0.0.20250730 |            0.0.0.20250509 |
+| common.vm                                |            0.0.0.20250805 |            0.0.0.20250509 |
 | cygwin.vm                                |                     3.6.4 |                     3.6.3 |
 | debloat.vm                               |            0.0.0.20250731 |            0.0.0.20250729 |
 | evtxecmd.vm                              |            1.5.0.20250730 |            1.5.0.20250219 |
@@ -17,6 +17,7 @@ The following packages local version do not match the latest version in MyGet.
 | googlechrome.vm                          |            0.0.0.20250730 |            0.0.0.20250414 |
 | hashcat.vm                               |                     7.0.0 |            6.2.6.20250219 |
 | hayabusa.vm                              |                     3.4.0 |                     3.3.0 |
+| internet_detector.vm                     |            1.0.0.20250805 |            1.0.0.20250426 |
 | js-beautify.vm                           |           1.15.1.20250730 |           1.15.1.20250219 |
 | js-deobfuscator.vm                       |            0.0.0.20250730 |            0.0.0.20250219 |
 | libraries.python3.vm                     |            0.0.0.20250730 |            0.0.0.20250716 |
