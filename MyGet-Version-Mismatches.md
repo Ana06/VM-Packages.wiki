@@ -15,6 +15,7 @@ The following packages local version do not match the latest version in MyGet.
 | ghidra.vm                                |                    11.4.1 |           11.3.2.20250430 |
 | gobuster.vm                              |                     3.8.0 |            3.6.0.20250219 |
 | googlechrome.vm                          |            0.0.0.20250730 |            0.0.0.20250414 |
+| goresym.vm                               |                     3.1.1 |            3.0.2.20250505 |
 | hashcat.vm                               |                     7.0.0 |            6.2.6.20250219 |
 | hayabusa.vm                              |                     3.4.0 |                     3.3.0 |
 | internet_detector.vm                     |            1.0.0.20250805 |            1.0.0.20250426 |
@@ -23,7 +24,7 @@ The following packages local version do not match the latest version in MyGet.
 | libraries.python3.vm                     |            0.0.0.20250730 |            0.0.0.20250716 |
 | malware-jail.vm                          |            0.0.0.20250730 |            0.0.0.20250219 |
 | metasploit.vm                            |           6.4.13.20250730 |           6.4.13.20250716 |
-| nmap.vm                                  |                    7.96.0 |                      7.94 |
+| nmap.vm                                  |                    7.97.0 |                      7.94 |
 | nodejs.vm                                |            0.0.0.20250730 |            0.0.0.20250219 |
 | notepadplusplus.vm                       |                     8.8.3 |                     8.8.1 |
 | npcap.vm                                 |                    1.83.0 |                      1.82 |
