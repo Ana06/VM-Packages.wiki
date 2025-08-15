@@ -50,5 +50,6 @@ The following packages local version do not match the latest version in MyGet.
 | vscode.vm                                |                   1.102.3 |                   1.100.3 |
 | windbg.vm                                |              1.2506.12002 |              1.2504.15001 |
 | windows-terminal.vm                      |                1.22.12111 |                1.22.11141 |
+| windump.vm                               |                           |              0.3.20250219 |
 | winscp.vm                                |                     6.5.3 |            6.5.1.20250724 |
 | wireshark.vm                             |                     4.4.8 |                     4.4.7 |
