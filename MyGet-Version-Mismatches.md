@@ -6,7 +6,7 @@ The following packages local version do not match the latest version in MyGet.
 | 7zip.vm                                  |           23.1.0.20250902 |          23.01.0.20250219 |
 | binaryninja.vm                           |         4.2.6455.20250814 |         4.2.6455.20250730 |
 | bstrings.vm                              |            1.5.3.20250917 |            0.0.0.20250730 |
-| chrome.extensions.vm                     |            0.0.0.20250902 |            0.0.0.20250218 |
+| chrome.extensions.vm                     |            0.0.0.20251017 |            0.0.0.20250218 |
 | cmder.vm                                 |           1.3.25.20250902 |           1.3.25.20250219 |
 | common.vm                                |            0.0.0.20250814 |            0.0.0.20250805 |
 | cryptotester.vm                          |                     1.7.3 |                     1.7.2 |
