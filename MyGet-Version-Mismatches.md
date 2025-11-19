@@ -19,7 +19,7 @@ The following packages local version do not match the latest version in MyGet.
 | hashcat.vm                               |                     7.1.2 |                     7.0.0 |
 | hayabusa.vm                              |                     3.5.0 |                     3.4.0 |
 | hollowshunter.vm                         |            0.4.1.20250917 |                     0.4.1 |
-| installer.vm                             |            0.0.0.20250801 |            0.0.0.20250424 |
+| installer.vm                             |            0.0.0.20251016 |            0.0.0.20250424 |
 | ipython.vm                               |           8.27.0.20250902 |           8.27.0.20250219 |
 | nasm.vm                                  |           2.16.3.20250902 |           2.16.3.20250219 |
 | nmap.vm                                  |                    7.98.0 |                      7.97 |
