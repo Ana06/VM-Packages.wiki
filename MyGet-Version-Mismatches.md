@@ -8,7 +8,7 @@ The following packages local version do not match the latest version in MyGet.
 | bstrings.vm                              |            1.5.3.20250917 |            0.0.0.20250730 |
 | chrome.extensions.vm                     |            0.0.0.20251017 |            0.0.0.20250218 |
 | cmder.vm                                 |           1.3.25.20250902 |           1.3.25.20250219 |
-| common.vm                                |            0.0.0.20250814 |            0.0.0.20250805 |
+| common.vm                                |            0.0.0.20251015 |            0.0.0.20250805 |
 | cryptotester.vm                          |                     1.7.3 |                     1.7.2 |
 | cygwin.vm                                |            3.6.4.20250902 |                     3.6.4 |
 | evtxecmd.vm                              |            1.5.0.20250814 |            1.5.0.20250730 |
